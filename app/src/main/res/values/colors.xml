@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_surface">#0F141A</color>
+    <color name="card_surface">#18202A</color>
+    <color name="card_stroke">#273444</color>
+    <color name="text_primary">#F3F6FA</color>
+    <color name="text_secondary">#9FB0C3</color>
+    <color name="accent_blue">#3B82F6</color>
+    <color name="status_pass_bg">#123424</color>
+    <color name="status_pass_fg">#34D399</color>
+    <color name="status_warn_bg">#3A2C12</color>
+    <color name="status_warn_fg">#FBBF24</color>
+    <color name="status_fail_bg">#3B161B</color>
+    <color name="status_fail_fg">#F87171</color>
+    <color name="status_neutral_bg">#1E293B</color>
+    <color name="status_neutral_fg">#94A3B8</color>
+</resources>

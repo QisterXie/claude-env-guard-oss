@@ -1,0 +1,28 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+*/build/
+.local-toolchain/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Signing & local secrets
+*.jks
+*.keystore
+*.p12
+local.properties
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+
+# macOS build outputs & archives
+macos/build/
+*.app/
+*.zip
+*.sha256

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Claude Env Guard</string>
+    <string name="subtitle">八项实时检测 · 任一红灯禁止放行</string>
+    <string name="btn_check_update">检查更新</string>
+    <string name="btn_add_profile">+ 新增档案</string>
+    <string name="btn_edit_profile">编辑</string>
+    <string name="btn_delete_profile">删除</string>
+    <string name="empty_profile_hint">尚未添加出口档案。点击「+ 新增档案」填入你的预期出口 IPv4 后开始检测。</string>
+    <string name="btn_recheck">重新检测</string>
+    <string name="btn_open_app">打开官方 Claude App</string>
+    <string name="btn_open_web">浏览器打开 claude.ai</string>
+    <string name="btn_leaks_webrtc">BrowserLeaks WebRTC 复核</string>
+    <string name="btn_leaks_dns">BrowserLeaks DNS 复核</string>
+    <string name="verdict_checking">正在执行 8 项安全检测…</string>
+    <string name="verdict_idle">请先选择或新增目标出口档案</string>
+</resources>
